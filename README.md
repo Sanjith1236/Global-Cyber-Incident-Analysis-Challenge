@@ -87,7 +87,7 @@ Global-Cyber-Incident-Analysis-Challenge/
 
 This is an ongoing project.
 
-The initial goal was to analyse one randomly selected cybersecurity incident each day for 30 days. The project has since evolved into a continuous research initiative, allowing additional incidents to be investigated beyond the initial challenge.
+The initial goal was to analyse one randomly selected cybersecurity incident each day. The project has since evolved into a continuous research initiative, allowing additional incidents to be investigated beyond the initial challenge.
 
 ## ⚠️ Disclaimer
 
