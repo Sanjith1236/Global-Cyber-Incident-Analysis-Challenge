@@ -1,104 +1,49 @@
 # Global Cyber Incident Analysis Challenge
 
-An ongoing independent research project analysing real-world cybersecurity incidents reported across the globe.
+I started this as a challenge to analyse one random cyber incident a day. I've since kept it going as a longer project, so I can look into more incidents beyond the original challenge.
 
-The objective is to understand how cyber incidents happen, what security weaknesses may be involved, how organisations detect and respond to threats, and what lessons cybersecurity professionals can learn from them.
+For each one, I try to work out what happened, which weaknesses may have been involved, how the organisation responded, and how a SOC team might detect and investigate something similar.
 
-This project began as a challenge and will continue as a long-term learning and research initiative.
+## Incident reports
 
-## 🎯 Project Objectives
-
-- Research real-world cybersecurity incidents across different industries and countries.
-- Understand the technologies, systems, and security controls involved.
-- Examine publicly documented attack methods and incident response actions.
-- Identify security gaps and potential defensive improvements.
-- Explore how SOC teams could detect, investigate, and respond to similar incidents.
-- Separate confirmed facts from assumptions, reported claims, and unknown information.
-- Improve cybersecurity research, threat analysis, and technical documentation skills.
-
-## 📂 Incident Reports
-
-| No. | Incident | Main Focus | Report |
+| No. | Incident | Focus | Report |
 |---|---|---|---|
-| 01 | Camden Council – United Kingdom | Online account security incident and potential personal data exposure | [Read Report](incidents/Day-01-Camden-Council.md) |
-| 02 | Electrolux Australia | Malicious third-party script and potential payment data exposure | [Read Report](incidents/Day-02-Electrolux-Australia.md) |
+| 01 | Camden Council, United Kingdom | Online account security incident and possible personal data exposure | [Read](incidents/Day-01-Camden-Council.md) |
+| 02 | Electrolux Australia | Malicious third-party script and possible payment data exposure | [Read](incidents/Day-02-Electrolux-Australia.md) |
 
-For the complete list and future updates, visit the [Incident Reports Index](incidents/README.md).
+The full list is in the [incident reports index](incidents/README.md).
 
-## 🔍 Research Methodology
+## What each report covers
 
-Each incident is examined using a consistent approach:
+- What happened and who was affected
+- A timeline of public updates
+- The systems and technologies involved
+- Security controls and any publicly documented weaknesses
+- How it was detected and handled
+- What is confirmed, what is only claimed and what is unknown
+- How a SOC might investigate it, including logs and detection ideas
+- What could be improved
+- Sources
 
-1. **Incident Overview** – Understand what happened and which organisation was affected.
-2. **Timeline** – Document important events and publicly reported updates.
-3. **Technology Analysis** – Explore the systems, applications, and technologies involved.
-4. **Security Controls** – Examine relevant security controls and publicly documented weaknesses.
-5. **Detection and Response** – Understand how the incident was discovered and how the organisation responded.
-6. **Facts vs. Assumptions** – Separate verified information from unconfirmed claims and unknowns.
-7. **Defensive Recommendations** – Identify practical security improvements and lessons.
-8. **SOC Investigation** – Explore relevant monitoring, log analysis, detection opportunities, and investigation techniques.
-9. **References** – Include sources supporting the analysis.
+## Ground rules
 
-## 🛡️ Research Principles
+I rely on official statements, reputable news and credible technical research, and I cite them.
 
-Accuracy and evidence are prioritised over speculation.
+A suspected attack method stays "suspected" until it's confirmed. Exposed data isn't assumed to be stolen. If something isn't public, I mark it as unknown. Any simulated logs or SOC scenarios are clearly labelled, and I update reports when new evidence appears.
 
-- Use official statements, reputable news organisations, and credible technical research.
-- Attribute findings to their original sources.
-- Do not present suspected attack methods or vulnerabilities as confirmed facts.
-- Do not assume that exposed information was necessarily copied or exfiltrated.
-- Do not invent IP addresses, timestamps, logs, indicators of compromise, or attacker identities.
-- Clearly identify hypothetical scenarios and simulated SOC exercises.
-- Record publicly unavailable information as unknown.
-- Update reports when credible new evidence becomes available.
-
-## 🧠 Skills Developed
-
-- Cybersecurity incident research
-- Threat intelligence analysis
-- Incident timeline reconstruction
-- Evidence verification and critical thinking
-- Web application security
-- Identity and access management concepts
-- Security monitoring and SOC investigation
-- Incident response analysis
-- Defensive security recommendations
-- Technical report writing
-
-## 📁 Repository Structure
+## Repository structure
 
 ```text
 Global-Cyber-Incident-Analysis-Challenge/
-│
 ├── README.md
-│
 ├── incidents/
 │   ├── README.md
 │   ├── Day-01-Camden-Council.md
 │   └── Day-02-Electrolux-Australia.md
-│
 └── resources/
     └── References.md
 ```
 
-## 📈 Project Progress
+## Disclaimer
 
-**Completed incident analyses: 2**
-
-This is an ongoing project.
-
-The initial goal was to analyse one randomly selected cybersecurity incident each day. The project has since evolved into a continuous research initiative, allowing additional incidents to be investigated beyond the initial challenge.
-
-## ⚠️ Disclaimer
-
-This repository is maintained for educational, research, and cybersecurity learning purposes.
-
-All analysis is based on publicly available information. It does not represent an official forensic investigation or claim access to the affected organisations' internal systems, logs, or investigation findings.
-
-All opinions, interpretations, and defensive recommendations are independent research conclusions and should not be confused with confirmed findings from the affected organisations.
-
----
-
-**Project:** Global Cyber Incident Analysis Challenge  
-**Focus:** Real-World Cyber Incidents | Threat Analysis | SOC Investigation | Defensive Security  
-**Status:** Ongoing
+This is a learning project based only on public information. It is not a forensic investigation, I have no access to any organisation's internal systems or logs, and the interpretations and recommendations are my own.
