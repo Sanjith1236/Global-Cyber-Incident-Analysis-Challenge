@@ -4,7 +4,7 @@ An ongoing independent research project analysing real-world cybersecurity incid
 
 The objective is to understand how cyber incidents happen, what security weaknesses may be involved, how organisations detect and respond to threats, and what lessons cybersecurity professionals can learn from them.
 
-This project began as a 30-day challenge and will continue as a long-term learning and research initiative.
+This project began as a challenge and will continue as a long-term learning and research initiative.
 
 ## 🎯 Project Objectives
 
